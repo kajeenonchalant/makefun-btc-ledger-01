@@ -30,7 +30,7 @@ STEP_MS = 15 * 60_000
 LOOKBACK = 8            # candles in the entry momentum window (2 hours)
 ENTRY_NUM = 103         # enter when close / close[-LOOKBACK] >= ENTRY_NUM / ENTRY_DEN (a 3% rise)
 ENTRY_DEN = 100
-BUY_PCT = 60            # share of total holdings risked on one position
+BUY_PCT = 100            # share of total holdings risked on one position
 MAX_POSITIONS = 2       # positions (held or awaiting a buy fill) at once
 TRAIL_NUM = 985         # trailing stop: sell when the close falls to 98.5% of the peak close since entry
 HARD_NUM = 985          # hard stop: sell when the close falls to 98.5% of the fill price
@@ -38,7 +38,7 @@ STOP_DEN = 1000
 EXIT_FAST = 8           # momentum exit: sell when the close is below the close EXIT_FAST candles ago
 TIME_STOP = 32          # sell a position this old (in its own candles) when it is not above its fill price
 COOLDOWN = 8            # candles to sit out an asset after selling it
-LAST_ENTRY_STEP = 272   # no fresh entries this close to the end (a fill needs a next candle, gains need time)
+LAST_ENTRY_STEP = 256   # no fresh entries this close to the end (a fill needs a next candle, gains need time)
 FALLBACK_STEP = 176     # from here, if nothing has filled yet, take one small trade on the least weak asset
 FALLBACK_LAST = 280
 FALLBACK_PCT = 20
