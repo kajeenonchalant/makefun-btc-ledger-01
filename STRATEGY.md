@@ -33,7 +33,7 @@ to know a price it has not been sent.
 A position is sold in full (100%) on the first of its own candles where any
 rule fires:
 
-- Trailing stop: the close falls to 98.5% of the highest close since entry.
+- Trailing stop: the close falls to 98.8% of the highest close since entry.
 - Hard stop: the close falls to 98.5% of the price the position filled at.
 - Momentum exit: the close is below the close 8 candles earlier.
 - Time stop: the position is 32 candles old and not above its fill price.

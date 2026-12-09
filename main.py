@@ -32,7 +32,7 @@ ENTRY_NUM = 103         # enter when close / close[-LOOKBACK] >= ENTRY_NUM / ENT
 ENTRY_DEN = 100
 BUY_PCT = 100            # share of total holdings risked on one position
 MAX_POSITIONS = 2       # positions (held or awaiting a buy fill) at once
-TRAIL_NUM = 985         # trailing stop: sell when the close falls to 98.5% of the peak close since entry
+TRAIL_NUM = 988         # trailing stop: sell when the close falls to 98.8% of the peak close since entry
 HARD_NUM = 985          # hard stop: sell when the close falls to 98.5% of the fill price
 STOP_DEN = 1000
 EXIT_FAST = 8           # momentum exit: sell when the close is below the close EXIT_FAST candles ago
